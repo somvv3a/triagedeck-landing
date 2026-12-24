@@ -96,7 +96,7 @@ svg.ico {
   position: fixed; top: 0; left: 0; right: 0; z-index: 40;
   display: flex; align-items: center; gap: 20px;
   height: 66px; padding: 0 clamp(16px, 4vw, 44px);
-  background: linear-gradient(180deg, rgba(5, 7, 10, .82), rgba(5, 7, 10, .28));
+  background: linear-gradient(180deg, rgba(5, 7, 10, .95), rgba(5, 7, 10, .74));
   backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
   border-bottom: 1px solid rgba(140, 180, 220, .07);
 }
