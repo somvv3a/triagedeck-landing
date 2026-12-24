@@ -737,8 +737,10 @@ kbd {
 }
 
 /* close CTA legibility over the faint panel */
-.close-inner .actions .btn-quiet {
-  background: rgba(8, 12, 18, .86);
-  border-color: rgba(140, 180, 220, .3);
+.close-inner .actions-single { margin-top: 34px; }
+.foot-top { margin-left: 6px; color: var(--dim); }
+.foot-top:hover { color: var(--ink); }
+.close-screen { opacity: .085; }
+.close-inner .actions-single .btn-primary {
+  box-shadow: 0 18px 46px rgba(3, 6, 10, .92), 0 0 0 12px rgba(5, 7, 10, .42);
 }
-.close-screen { opacity: .1; }
